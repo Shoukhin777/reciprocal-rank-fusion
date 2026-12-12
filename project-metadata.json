@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "reciprocal-rank-fusion",
+  "title": "Reciprocal Rank Fusion",
+  "summary": "Combine independent ranked search result lists using weighted reciprocal rank fusion with exact rational scores.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Unique ranking IDs with positive integer weights and unique document IDs in rank order, positive rank constant and result cutoff.",
+    "outputs": "Combined document ranks, exact rational fusion scores and number of supporting ranking lists.",
+    "documentation": "README.md",
+    "limitations": "Rank-based fusion only, not lexical or embedding retrieval, relevance certification or learned ranking. Caller must use consistent document identities. Ties resolve by document ID."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "rag",
+    "search",
+    "information-retrieval",
+    "rank-fusion",
+    "hybrid-search",
+    "python",
+    "unlimitedbd-labs",
+    "automation",
+    "open-source",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Rag",
+    "#Search",
+    "#InformationRetrieval",
+    "#RankFusion",
+    "#HybridSearch",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#Automation",
+    "#OpenSource",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Combine independent ranked search result lists using weighted reciprocal rank fusion with exact rational scores. Inputs: Unique ranking IDs with positive integer weights and unique document IDs in rank order, positive rank constant and result cutoff. Outputs: Combined document ranks, exact rational fusion scores and number of supporting ranking lists. Limits: Rank-based fusion only, not lexical or embedding retrieval, relevance certification or learned ranking. Caller must use consistent document identities. Ties resolve by document ID.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}

@@ -1,0 +1,21 @@
+# Reciprocal Rank Fusion
+
+> Combine independent ranked search result lists using weighted reciprocal rank fusion with exact rational scores.
+
+Created and owned by Shoukhin. MIT. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, synthetic example and limits.
+- [Metadata](project-metadata.json): Structured discovery.
+- [License](LICENSE): MIT terms.
+
+## Source and tests
+- [Implementation](tool.py)
+- [Unit tests](test_tool.py)
+
+## Automation
+- Input: Unique ranking IDs with positive integer weights and unique document IDs in rank order, positive rank constant and result cutoff.
+- Output: Combined document ranks, exact rational fusion scores and number of supporting ranking lists.
+- Example: python tool.py input.json
+- Test: python -m unittest -v
+- Limits: Rank-based fusion only, not lexical or embedding retrieval, relevance certification or learned ranking. Caller must use consistent document identities. Ties resolve by document ID.
